@@ -1,0 +1,1 @@
+Este proyecto consiste en el desarrollo progresivo de un planificador de viajes utilizando JavaScript, con el objetivo de aplicar conceptos fundamentales del lenguaje desde lo más básico hasta estructuras más organizadas como funciones y objetos.
